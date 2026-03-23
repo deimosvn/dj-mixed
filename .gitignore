@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Music files (too large for git)
+music/*.mp3
+music/*.wav
+music/*.ogg
+music/*.flac
+
+# MediaPipe model (downloaded separately)
+assets/*.task
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
